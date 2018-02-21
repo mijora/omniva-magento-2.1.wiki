@@ -4,7 +4,7 @@
 
 * ftp, ar susieta programinė įranga, leidžianti pasiekti serverį ir jame esančius parduotuvės failus (FileZilla,WinSCP ar kitos.) 
 * OmnivaLT  įskiepis (zip formatu) 
-* Opencart administratoriaus teises (įdiegti, redaguoti puslapio prieinamumą ir taip toliau)
+* Magento administratoriaus teises (įdiegti, redaguoti puslapio prieinamumą ir taip toliau)
 
 ### Diegimo instrukcijos
 
