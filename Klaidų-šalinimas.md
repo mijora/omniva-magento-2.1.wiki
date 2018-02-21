@@ -10,4 +10,5 @@ Susidurus su omnivos modulio klaidomis kreiptis su įvardintos klaidos aprašymu
 
 * Admin valdymo skydelio vartotojas su įgalintomis teisėmis matyti su moduliu susijusius puslapius.
 * Ftp prisijungimai prie serverio failų modifikavimui.(ftp(serveris, vartotojas, slaptažodis))
+* Prisijungimas prie SSH.
 * Kontaktai problemų sprendimui.``
