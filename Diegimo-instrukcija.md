@@ -22,3 +22,11 @@
 
 * Po sėkmingo instaliavimo, modulio konfiguravimo langas turėtų atsirasti prie System->Configuration->Shipping Methods.
 ![](https://mijora.ams3.digitaloceanspaces.com/mg1.png)
+
+
+***
+
+[Išbandykite](http://magento19.omniva.mijora.lt/admin)
+
+> omniva<br>
+> omniva2018
