@@ -26,7 +26,3 @@
 
 ***
 
-[Išbandykite](http://magento19.omniva.mijora.lt/admin)
-
-> omniva<br>
-> omniva2018
