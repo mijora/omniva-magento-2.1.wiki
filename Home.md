@@ -6,7 +6,7 @@ Welcome to the omniva-magento-2.1 wiki!
 
 [Naudojimosi Video](https://mijora.ams3.digitaloceanspaces.com/Magento%202.1%202018%20geras.webm)
 
-_Demo_
+_Demo_<br>
 http://magento21.omniva.mijora.lt/admin
 
 > omniva<br>
