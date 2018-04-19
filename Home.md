@@ -4,7 +4,9 @@ Welcome to the omniva-magento-2.1 wiki!
 
 [Naudojimosi instrukcija su PDF download](https://mijora.ams3.digitaloceanspaces.com/MAGENTO%202.1%20%20instrukcija.pdf)
 
-http://magento21.omniva.mijora.lt/admin
+[Naudojimosi Video](https://mijora.ams3.digitaloceanspaces.com/Magento%202.1%202018%20geras.webm)
+
+[Demo puslapis](http://magento21.omniva.mijora.lt/admin)
 
 > omniva<br>
 > omniva2018
